@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Pengumuman Kelulusan SD NEGERI 7 TEKOLABBUA</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+  </head>
+  <body>
+    <div class="overlay"></div>
+
+    <div class="container">
+      <div class="logo">🎓</div>
+
+      <h1>PENGUMUMAN KELULUSAN SD NEGERI 7 TEKOLABBUA</h1>
+
+      <p class="subtitle">
+        Siswa Kelas VI Tahun Pelajaran 2025/2026 <br />
+        masukan nama lengkap pake kapital semua untuk melihat hasil kelulusan
+      </p>
+
+      <input type="text" id="nama" placeholder="Masukkan Nama Siswa" />
+
+      <button onclick="cekKelulusan()">LIHAT HASIL</button>
+
+      <div id="loading"></div>
+
+      <div id="hasil"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
